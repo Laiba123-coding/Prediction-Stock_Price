@@ -49,24 +49,10 @@ The aim is to compare traditional linear modeling with an ensemble-based approac
 4. **Prediction:** Predicted next day’s closing prices
 5. **Evaluation:** Compared models using metrics like **R² score** and plotted **Actual vs Predicted** values
 
----
+## Skills Practiced 
+● Time series data handling
+● Regression modeling 
+● Data fetching using APIs (yfinance)
+● Plotting predictions vs real data
 
-## 📊 Results & Visualization
-Example plot showing actual vs predicted prices:
-
-![Stock Price Prediction Plot](assets/actual_vs_predicted.png)
-
----
-
-## 📌 How to Run
-```bash
-# 1️⃣ Clone the repository
-git clone https://github.com/yourusername/stock-price-prediction.git
-cd stock-price-prediction
-
-# 2️⃣ Install dependencies
-pip install -r requirements.txt
-
-# 3️⃣ Run the script
-python stock_prediction.py
 
